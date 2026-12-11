@@ -1,0 +1,16 @@
+/.agents/
+.idea/
+.m2/
+*.iml
+*.log
+.env
+.env.*
+!.env.example
+/ai-config.cmd
+/backend/target/
+/backend/config/*.properties
+/backend/uploads/
+/backend/logs/
+/backend/run-logs/
+/frontend/node_modules/
+/uploads/

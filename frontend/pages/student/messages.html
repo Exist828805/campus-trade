@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>留言中心 - 校园二手市场</title>
+    <link rel="stylesheet" href="../app.css">
+</head>
+<body data-page="studentMessages">
+    <header class="topbar">
+        <div class="topbar-inner">
+            <div class="brand">校园二手市场</div>
+            <nav class="nav">
+                <a data-nav href="index.html">首页</a>
+                <a data-nav href="my-products.html">我的发布</a>
+                <a data-nav href="my-trades.html">我的交易</a>
+                <a data-nav href="messages.html">留言中心</a>
+                <a data-nav href="profile.html">个人中心</a>
+            </nav>
+            <div class="user-box"><span id="userName">用户</span><button class="btn orange" id="logoutBtn">退出</button></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="panel">
+            <h1 class="panel-title">留言中心 <span class="badge red">未读 <span id="unreadCount">0</span></span></h1>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>关联物品</th><th>留言人</th><th>内容</th><th>状态</th><th>时间</th><th>操作</th></tr>
+                    </thead>
+                    <tbody id="messagesBody"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="../app.js"></script>
+</body>
+</html>

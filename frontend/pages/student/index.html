@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>校园二手市场 - 学生端</title>
+    <link rel="stylesheet" href="../app.css">
+</head>
+<body data-page="studentHome">
+    <header class="topbar">
+        <div class="topbar-inner">
+            <div class="brand">校园二手市场</div>
+            <nav class="nav">
+                <a data-nav href="index.html">首页</a>
+                <a data-nav href="my-products.html">我的发布</a>
+                <a data-nav href="my-trades.html">我的交易</a>
+                <a data-nav href="messages.html">留言中心</a>
+                <a data-nav href="profile.html">个人中心</a>
+            </nav>
+            <div class="user-box"><span id="userName">用户</span><button class="btn orange" id="logoutBtn">退出</button></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="category-nav-panel is-collapsed" aria-label="校园分类导航">
+            <div class="category-nav-top">
+                <button class="category-nav-close" id="resetBtn" type="button" aria-label="展开分类导航" aria-expanded="false">
+                    <span class="category-nav-menu-line"></span>
+                    <span class="category-nav-menu-line"></span>
+                </button>
+
+                <div class="category-nav-search">
+                    <span class="category-nav-badge">CT</span>
+                    <input class="category-nav-input" id="keyword" type="search" placeholder="搜索教材、耳机、自行车..." aria-label="搜索商品">
+                    <button class="category-nav-submit" id="searchBtn" type="button">搜索</button>
+                </div>
+
+                <div class="category-nav-actions">
+                    <button class="category-nav-publish" id="publishBtn" type="button">发布物品</button>
+                </div>
+            </div>
+
+            <div class="category-nav-cards">
+                <article class="category-nav-card">
+                    <h3>学习资料</h3>
+                    <button type="button" data-home-keyword="教材" class="category-nav-link">↗ 教材资料</button>
+                    <button type="button" data-home-keyword="考研" class="category-nav-link">↗ 考研考证</button>
+                </article>
+                <article class="category-nav-card purple">
+                    <h3>数码设备</h3>
+                    <button type="button" data-home-keyword="耳机" class="category-nav-link">↗ 耳机键盘</button>
+                    <button type="button" data-home-keyword="电脑" class="category-nav-link">↗ 电脑配件</button>
+                </article>
+                <article class="category-nav-card blue">
+                    <h3>校园生活</h3>
+                    <button type="button" data-home-keyword="自行车" class="category-nav-link">↗ 自行车</button>
+                    <button type="button" data-home-keyword="生活" class="category-nav-link">↗ 生活用品</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="grid" id="itemGrid"></section>
+    </main>
+
+    <div class="modal" id="detailModal" aria-hidden="true">
+        <div class="modal-card">
+            <div class="modal-head">
+                <h2>物品详情</h2>
+                <button class="close" data-close>&times;</button>
+            </div>
+            <div id="detailBody"></div>
+        </div>
+    </div>
+
+    <script src="../app.js"></script>
+</body>
+</html>

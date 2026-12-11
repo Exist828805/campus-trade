@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Trade</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas class="soft-aurora-canvas" aria-hidden="true"></canvas>
+<div class="background-glow"></div>
+<nav class="navbar">
+    <div class="brand">
+        <span class="logo-dot"></span>
+        Campus Trade
+    </div>
+    <div class="nav-links">
+        <a href="#market">二手集市</a>
+        <a href="#publish">发布闲置</a>
+        <a href="#messages">留言提醒</a>
+        <a href="#admin">数据看板</a>
+    </div>
+    <button class="ghost-btn" id="authOpenBtn">登录 / 注册</button>
+</nav>
+
+<section class="velocity-section" aria-label="Scrolling welcome title">
+    <div class="velocity-parallax" data-base-velocity="-92">
+        <div class="velocity-scroller" data-text="Welcome to"></div>
+    </div>
+    <div class="velocity-parallax" data-base-velocity="76">
+        <div class="velocity-scroller velocity-scroller-cn" data-text="校园二手交易平台"></div>
+    </div>
+</section>
+
+<main>
+    <section class="hero">
+        <div class="hero-copy reveal">
+            <p class="eyebrow">Campus Second-hand Platform</p>
+            <h1>让校园闲置流动起来</h1>
+            <p class="subtitle">发布闲置、留言咨询、发起交易、查看记录，学生端与管理员端一套完成。</p>
+            <div class="hero-actions">
+                <button class="primary-btn" data-scroll-target="#market">立即逛逛</button>
+                <button class="glass-btn" data-scroll-target="#publish">发布我的闲置</button>
+            </div>
+        </div>
+        <div class="swap-stage reveal delay" aria-label="校园二手卡片交换展示">
+            <div class="card-swap-container">
+            <article class="swap-card card">
+                <div class="swap-card-bar">
+                    <span class="bar-icon">⌘</span>
+                    <span>热门闲置</span>
+                </div>
+                <div class="swap-card-body">
+                    <div class="swap-visual visual-keyboard"></div>
+                    <p class="swap-tag">数码电子 · 留言 12 · 浏览 368</p>
+                    <h3>九成新机械键盘</h3>
+                    <strong>￥129</strong>
+                </div>
+            </article>
+            <article class="swap-card card">
+                <div class="swap-card-bar">
+                    <span class="bar-icon">◉</span>
+                    <span>同校交易</span>
+                </div>
+                <div class="swap-card-body">
+                    <div class="swap-visual visual-books"></div>
+                    <p class="swap-tag">书籍教材 · 当面自提</p>
+                    <h3>考研英语全套资料</h3>
+                    <strong>￥39</strong>
+                </div>
+            </article>
+            <article class="swap-card card">
+                <div class="swap-card-bar">
+                    <span class="bar-icon">⌁</span>
+                    <span>快速流转</span>
+                </div>
+                <div class="swap-card-body">
+                    <div class="swap-visual visual-bike"></div>
+                    <p class="swap-tag">运动器材 · 今日上新</p>
+                    <h3>轻量山地自行车</h3>
+                    <strong>￥480</strong>
+                </div>
+            </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="market" class="section">
+        <div class="section-title">
+            <p>Marketplace</p>
+            <h2>商品浏览</h2>
+        </div>
+        <div class="market-card-nav">
+            <nav class="card-nav" aria-label="商品分类导航">
+                <div class="card-nav-top">
+                    <div class="hamburger-menu" role="button" tabindex="0" aria-label="打开分类菜单" aria-expanded="false">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </div>
+                    <div class="card-nav-search">
+                        <span class="logo-mark">CT</span>
+                        <input class="market-search-input" type="search" placeholder="搜索教材、耳机、自行车..." aria-label="搜索商品">
+                    </div>
+                    <button class="card-nav-cta" type="button" data-category="all">全部分类</button>
+                </div>
+                <div class="card-nav-content" aria-hidden="true">
+                    <article class="nav-card" data-card-category="books">
+                        <h3>学习资料</h3>
+                        <button type="button" data-category="books">教材资料</button>
+                        <button type="button" data-category="books">考研考证</button>
+                    </article>
+                    <article class="nav-card" data-card-category="digital">
+                        <h3>数码设备</h3>
+                        <button type="button" data-category="digital">耳机键盘</button>
+                        <button type="button" data-category="digital">电脑配件</button>
+                    </article>
+                    <article class="nav-card" data-card-category="life">
+                        <h3>校园生活</h3>
+                        <button type="button" data-category="life">自行车</button>
+                        <button type="button" data-category="life">生活用品</button>
+                    </article>
+                </div>
+            </nav>
+        </div>
+        <div class="grid circular-gallery" tabindex="0" aria-label="商品弧形滑动画廊">
+            <article class="item-card" data-category="digital"><div class="thumb t1"></div><h3>蓝牙降噪耳机</h3><p>数码电子</p><b>￥199</b></article>
+            <article class="item-card" data-category="books"><div class="thumb t2"></div><h3>考研英语资料</h3><p>书籍教材</p><b>￥39</b></article>
+            <article class="item-card" data-category="life"><div class="thumb t3"></div><h3>山地自行车</h3><p>运动器材</p><b>￥480</b></article>
+            <article class="item-card" data-category="life"><div class="thumb t4"></div><h3>宿舍护眼台灯</h3><p>生活用品</p><b>￥58</b></article>
+            <article class="item-card" data-category="digital"><div class="thumb t5"></div><h3>九成新机械键盘</h3><p>数码电子</p><b>￥129</b></article>
+            <article class="item-card" data-category="books"><div class="thumb t6"></div><h3>高数复习笔记</h3><p>书籍教材</p><b>￥26</b></article>
+        </div>
+    </section>
+
+    <section id="publish" class="section split">
+        <div class="panel">
+            <p class="eyebrow">Publish</p>
+            <h2>发布闲置</h2>
+            <form id="publishForm" class="publish-form">
+                <input name="title" placeholder="商品标题">
+                <input name="price" type="number" step="0.01" min="0" placeholder="商品价格">
+                <select name="categoryId" aria-label="选择商品分类">
+                    <option value="">选择分类</option>
+                    <option value="1">数码电子</option>
+                    <option value="2">书籍教材</option>
+                    <option value="3">生活用品</option>
+                    <option value="4">运动器材</option>
+                </select>
+                <textarea name="description" placeholder="商品描述"></textarea>
+                <button class="primary-btn" type="submit">提交发布</button>
+                <p class="form-hint" id="publishHint">登录后可以发布闲置，发布成功会自动刷新商品列表。</p>
+            </form>
+        </div>
+        <div id="messages" class="panel">
+            <p class="eyebrow">Messages</p>
+            <h2>留言未读提醒</h2>
+            <div class="message-row unread">有人咨询：这个键盘还在吗？<span>未读</span></div>
+            <div class="message-row">卖家回复：可以今晚校门口交易<span>已读</span></div>
+            <div class="message-row unread">有人咨询：能便宜一点吗？<span>未读</span></div>
+        </div>
+    </section>
+
+    <section id="business" class="section">
+        <div class="section-title">
+            <p>My Campus Trade</p>
+            <h2>我的业务中心</h2>
+        </div>
+        <div class="business-board">
+            <div class="panel business-card">
+                <div class="business-card-title">
+                    <p class="eyebrow">Items</p>
+                    <button class="glass-btn small-btn" type="button" data-refresh-business>刷新</button>
+                </div>
+                <h3>我的发布</h3>
+                <div class="business-list" id="myItemsList">
+                    <p class="empty-text">登录后查看你发布的闲置商品。</p>
+                </div>
+            </div>
+            <div class="panel business-card">
+                <div class="business-card-title">
+                    <p class="eyebrow">Messages</p>
+                    <span class="badge" id="unreadBadge">0 未读</span>
+                </div>
+                <h3>留言咨询</h3>
+                <div class="business-list" id="myMessagesList">
+                    <p class="empty-text">登录后查看留言记录。</p>
+                </div>
+            </div>
+            <div class="panel business-card">
+                <div class="business-card-title">
+                    <p class="eyebrow">Trades</p>
+                    <span class="badge">状态流转</span>
+                </div>
+                <h3>交易记录</h3>
+                <div class="business-list" id="myTradesList">
+                    <p class="empty-text">登录后查看交易记录。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="admin" class="section">
+        <div class="section-title">
+            <p>Admin Dashboard</p>
+            <h2>管理员数据看板</h2>
+        </div>
+        <div class="dashboard">
+            <div class="metric"><span>用户总数</span><b id="adminUserCount">--</b></div>
+            <div class="metric"><span>商品数量</span><b id="adminItemCount">--</b></div>
+            <div class="metric"><span>完成交易</span><b id="adminCompletedTradeCount">--</b></div>
+            <div class="metric"><span>热门分类</span><b id="adminHotCategory">--</b></div>
+        </div>
+        <div class="admin-tools">
+            <div class="panel admin-panel">
+                <div class="business-card-title">
+                    <p class="eyebrow">Hot Ranking</p>
+                    <button class="glass-btn small-btn" type="button" id="adminRefreshBtn">刷新数据</button>
+                </div>
+                <h3>热门分类排行</h3>
+                <div class="business-list" id="hotCategoryList">
+                    <p class="empty-text">管理员登录后查看热门分类。</p>
+                </div>
+            </div>
+            <div class="panel admin-panel">
+                <div class="business-card-title">
+                    <p class="eyebrow">Report</p>
+                    <button class="primary-btn small-btn" type="button" id="exportReportBtn">导出 Excel</button>
+                </div>
+                <h3>近 30 天交易报表</h3>
+                <div class="business-list" id="tradeReportList">
+                    <p class="empty-text">管理员登录后查看交易报表。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<div class="auth-modal" id="authModal" aria-hidden="true">
+    <div class="auth-card" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+        <button class="auth-close" id="authCloseBtn" type="button" aria-label="关闭登录弹窗">×</button>
+        <p class="eyebrow">Account</p>
+        <h2 id="authTitle">登录校园账号</h2>
+        <form id="authForm">
+            <input name="username" autocomplete="username" placeholder="用户名，例如 zhangsan">
+            <input name="password" type="password" autocomplete="current-password" placeholder="密码，至少 6 位">
+            <input name="nickname" class="register-only" placeholder="昵称，注册时填写">
+            <div class="auth-actions">
+                <button class="primary-btn" type="submit">登录</button>
+                <button class="glass-btn" type="button" id="authModeBtn">切换注册</button>
+            </div>
+            <p class="form-hint" id="authHint">演示管理员：admin / 123456。也可以注册学生账号。</p>
+        </form>
+    </div>
+</div>
+
+<div class="detail-modal" id="itemDetailModal" aria-hidden="true">
+    <div class="detail-card" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+        <button class="auth-close" id="detailCloseBtn" type="button" aria-label="关闭商品详情">×</button>
+        <div class="detail-thumb" id="detailThumb"></div>
+        <p class="eyebrow" id="detailCategory">Campus Item</p>
+        <h2 id="detailTitle">商品详情</h2>
+        <p class="detail-desc" id="detailDesc"></p>
+        <strong class="detail-price" id="detailPrice"></strong>
+        <div class="detail-actions">
+            <textarea id="messageContent" placeholder="想问卖家什么？例如：今晚可以校内自提吗？"></textarea>
+            <button class="glass-btn" type="button" id="sendMessageBtn">留言咨询</button>
+            <button class="primary-btn" type="button" id="createTradeBtn">发起交易</button>
+        </div>
+    </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="./script.js"></script>
+</body>
+</html>

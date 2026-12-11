@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>统计分析 - 管理员后台</title>
+    <link rel="stylesheet" href="../app.css">
+</head>
+<body data-page="adminStatistics">
+    <header class="topbar">
+        <div class="topbar-inner">
+            <div class="brand">管理员后台</div>
+            <nav class="nav">
+                <a data-nav href="index.html">首页</a>
+                <a data-nav href="users.html">用户管理</a>
+                <a data-nav href="products.html">物品管理</a>
+                <a data-nav href="trades.html">交易管理</a>
+                <a data-nav href="statistics.html">统计分析</a>
+            </nav>
+            <div class="user-box"><span id="userName">管理员</span><button class="btn orange" id="logoutBtn">退出</button></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="panel">
+            <h1 class="panel-title">统计分析</h1>
+            <button class="btn green" id="exportStatsBtn">导出交易报表</button>
+            <div class="stats-grid" id="statsCards"></div>
+            <h2>热门交易分类</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>排名</th><th>分类</th><th>交易次数</th><th>占比</th></tr></thead>
+                    <tbody id="hotCategoryBody"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="../app.js"></script>
+</body>
+</html>

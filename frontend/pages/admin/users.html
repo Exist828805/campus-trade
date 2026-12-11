@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户管理 - 管理员后台</title>
+    <link rel="stylesheet" href="../app.css">
+</head>
+<body data-page="adminUsers">
+    <header class="topbar">
+        <div class="topbar-inner">
+            <div class="brand">管理员后台</div>
+            <nav class="nav">
+                <a data-nav href="index.html">首页</a>
+                <a data-nav href="users.html">用户管理</a>
+                <a data-nav href="products.html">物品管理</a>
+                <a data-nav href="trades.html">交易管理</a>
+                <a data-nav href="statistics.html">统计分析</a>
+            </nav>
+            <div class="user-box"><span id="userName">管理员</span><button class="btn orange" id="logoutBtn">退出</button></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="panel">
+            <h1 class="panel-title">用户管理</h1>
+            <div class="toolbar">
+                <input class="field" id="userKeyword" placeholder="搜索学号或用户名">
+                <button class="btn" id="userSearchBtn">搜索</button>
+            </div>
+            <div class="table-wrap" style="margin-top:22px">
+                <table>
+                    <thead><tr><th>学号</th><th>用户名</th><th>联系电话</th><th>注册时间</th><th>操作</th></tr></thead>
+                    <tbody id="usersBody"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="../app.js"></script>
+</body>
+</html>
